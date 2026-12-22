@@ -7,7 +7,6 @@ I'm a Year 1 student at the **African Leadership Academy** (South Africa), origi
   - *Stack:* Python, Flask, React (Vite), SQLite
   - *Repo:* [abelandreas282/SeedGuard](https://github.com/abelandreas282/SeedGuard)
 - **ARPL Research (2026–2027)** — Scholar in the African Research Program for Leaders exploring green nanotechnology, computational physics, and biomedical/otorhinolaryngology applications.
-- **Entrepreneurial Leadership** — Conducting community interviews and problem-solving research around practical healthcare and local impact.
 
 ## Tools & Stack
 - **Languages:** Python, JavaScript, SQL
